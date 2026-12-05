@@ -5,6 +5,8 @@ permissions:
     build: true
   esbuild:
     build: true
+  posthog-js:
+    skills: true
   workerd:
     build: true
 
