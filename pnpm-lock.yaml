@@ -270,11 +270,11 @@ importers:
         specifier: ^0.13.1
         version: 0.13.1
       posthog-js:
-        specifier: ^1.457.10
-        version: 1.457.10(@types/react@19.3.3)(react@19.3.1)
+        specifier: ^1.457.11
+        version: 1.457.11(@types/react@19.3.3)(react@19.3.1)
       posthog-node:
-        specifier: ^6.5.2
-        version: 6.5.2(rxjs@7.8.2)
+        specifier: ^6.7.0
+        version: 6.7.0(rxjs@7.8.2)
       psn-api:
         specifier: ^2.18.1
         version: 2.18.1
@@ -6458,8 +6458,8 @@ packages:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
-  posthog-js@1.457.10:
-    resolution: {integrity: sha512-t/t4XFFuY4DyRxkcrYSmjOWPuD42iegV6r7cIAgxq5Tx4U7Eyx6p2Mjp8oxoUZgtIjL3URV0da1cSBi7YAdACQ==}
+  posthog-js@1.457.11:
+    resolution: {integrity: sha512-HaNIvdm4eVt1DYwQ7HsBcPNncLqR/w+yzL9RorWSGzxQI/cQ+09x91tacTSNK9idpQdIPS5CO08R6dMxXC10wg==}
     peerDependencies:
       '@types/react': '>=16.8.0'
       react: '>=16.8.0'
@@ -6469,8 +6469,8 @@ packages:
       react:
         optional: true
 
-  posthog-node@6.5.2:
-    resolution: {integrity: sha512-qznSDMn6zcryPg8Uj7SX0xdp01Q3Hr6xCefVqSEhZWxCM+B5706jkq2orZ1UrgEw6PBZm5GZY8GAqCSJqE3u6w==}
+  posthog-node@6.7.0:
+    resolution: {integrity: sha512-EK+VhBgOcM1pb0N3nTAgLq5ApA0X/GsnQKjvzvF6MMdg16IJiHmyfEI0aCMZ17eyMeuDSnbYizDc8PnSWzO6UA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
       '@opentelemetry/api': ^1.2.0
@@ -14562,7 +14562,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.4
 
-  posthog-js@1.457.10(@types/react@19.3.3)(react@19.3.1):
+  posthog-js@1.457.11(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       '@posthog/browser-common': 0.15.5
       '@posthog/core': 1.71.5
@@ -14580,7 +14580,7 @@ snapshots:
     transitivePeerDependencies:
       - preact-render-to-string
 
-  posthog-node@6.5.2(rxjs@7.8.2):
+  posthog-node@6.7.0(rxjs@7.8.2):
     dependencies:
       '@posthog/core': 1.71.5
     optionalDependencies:
