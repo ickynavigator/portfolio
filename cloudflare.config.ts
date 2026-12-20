@@ -11,13 +11,26 @@ export default defineConfig({
     workersDev: true,
     previewUrls: true,
     observability: {
+      enabled: true,
+      headSamplingRate: 1,
+      redactQueryString: false,
       logs: {
         enabled: true,
         invocationLogs: true,
+        headSamplingRate: 1,
+        persist: true,
       },
       traces: {
         enabled: true,
+        headSamplingRate: 1,
+        persist: true,
       },
+      issues: {
+        enabled: true,
+      },
+    },
+    cache: {
+      enabled: true,
     },
     env: {
       WEBSITE_URL: bindings.text("https://obifortune.com"),
