@@ -12,6 +12,7 @@
     "lint": "eslint --cache",
     "lint:fix": "eslint --fix --cache",
     "typecheck": "tsc --project tsconfig.json --noEmit",
+    "astrocheck": "astro check",
     "knip": "knip --cache",
     "typegen": "$npm_execpath typegen:sa && $npm_execpath typegen:cf",
     "typegen:cf": "cf workers types",

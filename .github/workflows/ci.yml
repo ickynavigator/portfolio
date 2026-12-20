@@ -24,7 +24,7 @@ jobs:
 
       - name: Run Astro Check
         run: |
-          pnpm run astro check
+          pnpm run astrocheck
 
       - name: Run Typecheck
         run: |
