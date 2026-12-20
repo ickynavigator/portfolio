@@ -1,8 +1,9 @@
-import { env } from "cloudflare:workers";
+import { exports } from "cloudflare:workers";
 import { getUserPlayedGames } from "psn-api";
 
 export async function getPSNStats() {
-  const authorization = await env.PSN_AUTH.getByName("psn").getAuthorization();
+  const authorization =
+    await exports.PsnAuth.getByName("psn").getAuthorization();
   const title = await getUserPlayedGames(authorization, "me", {
     limit: 16,
     offset: 0,
