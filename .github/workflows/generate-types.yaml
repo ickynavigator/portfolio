@@ -36,7 +36,7 @@ jobs:
       - name: Commit Changes if any
         id: commit_changes
         run: |
-          git add sanity.types.ts sanity.schema.json wrangler.jsonc worker-configuration.d.ts
+          git add sanity.types.ts sanity.schema.json
           if git diff --cached --quiet; then
               echo "No changes to commit."
               echo "changes=false" >> $GITHUB_OUTPUT

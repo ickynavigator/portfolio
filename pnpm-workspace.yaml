@@ -17,3 +17,6 @@ skills:
 
 publicHoistPattern:
   - vite
+
+allowBuilds:
+  esbuild: true

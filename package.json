@@ -3,25 +3,23 @@
   "type": "module",
   "version": "0.0.1",
   "scripts": {
-    "dev": "astro dev",
+    "dev": "cf dev",
     "dev:sa": "sanity dev",
-    "start": "astro dev",
     "prebuild": "astro check",
-    "build": "astro build",
+    "build": "cf build",
+    "deploy:cf": "cf deploy",
     "deploy:sa": "sanity schema deploy --manifest-dir ./public/studio/static",
-    "preview": "astro build && wrangler dev",
-    "astro": "astro",
     "lint": "eslint --cache",
     "lint:fix": "eslint --fix --cache",
     "typecheck": "tsc --project tsconfig.json --noEmit",
     "knip": "knip --cache",
     "typegen": "$npm_execpath typegen:sa && $npm_execpath typegen:cf",
-    "typegen:cf": "wrangler types",
+    "typegen:cf": "cf workers types",
     "typegen:sa": "sanity schema extract --force && sanity typegen generate"
   },
   "dependencies": {
     "@astrojs/check": "0.9.12",
-    "@astrojs/cloudflare": "14.4.10",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/react": "7.1.10",
     "@astrojs/rss": "4.0.20",
     "@astrojs/sitemap": "3.7.8",
@@ -63,6 +61,7 @@
   },
   "devDependencies": {
     "@astrojs/ts-plugin": "1.11.1",
+    "@cloudflare/vite-plugin": "^2.2.0",
     "@eslint/js": "^10.0.1",
     "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
     "@sanity-labs/eslint-plugin": "^1.1.9",
@@ -71,6 +70,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "cf": "^1.2.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-astro": "^3.2.3",
@@ -82,8 +82,7 @@
     "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "6.0.3",
-    "typescript-eslint": "^8.76.0",
-    "wrangler": "^4.171.0"
+    "typescript-eslint": "^8.76.0"
   },
   "packageManager": "pnpm@12.30.1"
 }

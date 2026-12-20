@@ -15,7 +15,6 @@
             ]
         },
         "types": [
-            "./worker-configuration.d.ts",
             "node"
         ],
         "jsx": "react-jsx",
@@ -29,6 +28,7 @@
     },
     "include": [
         ".astro/types.d.ts",
+        ".cloudflare/types/index.d.ts",
         "**/*"
     ],
     "exclude": [

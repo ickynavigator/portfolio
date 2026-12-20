@@ -29,9 +29,7 @@ All commands are run from the root of the project, from a terminal with `pnpm ru
 | :----------- | :------------------------------------------------------------------------------------- |
 | `dev`        | Starts local dev server at `localhost:4321`                                            |
 | `build`      | Build your production site to `./dist/`, will generate app types and check astro setup |
-| `preview`    | Deploy a local preview of the build with wrangler                                      |
 | `typegen`    | Generate all user types                                                                |
-| `typegen:cf` | Generate types from bindings and module rules in configuration                         |
 | `dev:sa`     | Starts sanity dev server at `localhost:3333`                                           |
 | `deploy:sa`  | Deploy sanity schema to the cloud                                                      |
 | `typegen:sa` | Extract sanity schema info and generate types                                          |
