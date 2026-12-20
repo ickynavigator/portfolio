@@ -74,6 +74,7 @@ export default defineConfig(
       "**/node_modules/",
       ".git/",
       ".astro/",
+      ".cloudflare/",
       "dist/",
       ".sanity/",
       "./sanity.types.ts",
