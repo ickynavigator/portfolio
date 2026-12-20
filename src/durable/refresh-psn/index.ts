@@ -14,7 +14,7 @@ const RENEW_BACKOFF_MS = 5 * 60 * 1000;
 const STORAGE_KEY = "authorization";
 const RENEW_FAILED_AT_KEY = "renewFailedAt";
 
-export interface StoredAuthorization extends AuthTokensResponse {
+interface StoredAuthorization extends AuthTokensResponse {
   expiresAt: number;
 }
 
