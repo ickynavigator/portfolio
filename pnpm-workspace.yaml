@@ -10,11 +10,6 @@ permissions:
   workerd:
     build: true
 
-skills:
-  dirs:
-    - .claude/skills
-    - .agents/skills
-
 publicHoistPattern:
   - vite
 
