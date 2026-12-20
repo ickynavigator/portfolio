@@ -22,9 +22,15 @@ jobs:
 
       - name: Deploy Studio
         id: deploy
+        shell: bash
         run: |
-          DEPLOY_URL=$(pnpm dlx sanity deploy --yes | grep -o 'https://.*.sanity.studio/' | tail -1)
-          echo "DEPLOY_URL=$DEPLOY_URL" >> $GITHUB_ENV
-          echo "url=$DEPLOY_URL" >> $GITHUB_OUTPUT
+          set -euo pipefail
+          pnpm sanity deploy --yes 2>&1 | tee deploy.log
+          DEPLOY_URL=$(grep -oE 'https://[a-z0-9-]+\.sanity\.studio/?' deploy.log | tail -1)
+          if [ -z "$DEPLOY_URL" ]; then
+            echo "::error::Could not find deploy URL in output"
+            exit 1
+          fi
+          echo "url=$DEPLOY_URL" >> "$GITHUB_OUTPUT"
         env:
           SANITY_AUTH_TOKEN: ${{ secrets.SANITY_API_DEPLOY_TOKEN }}
