@@ -1,5 +1,5 @@
 permissions:
-  '@tanstack/charts':
+  "@tanstack/charts":
     skills: true
   core-js:
     build: true
@@ -17,7 +17,3 @@ allowBuilds:
   esbuild: true
 
 minimumReleaseAgeStrict: true
-
-minimumReleaseAgeExclude:
-  - globster@1.0.2
-  - knip@6.57.0
