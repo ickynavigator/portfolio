@@ -3,8 +3,6 @@ permissions:
     skills: true
   core-js:
     build: true
-  esbuild:
-    build: true
   posthog-js:
     skills: true
   workerd:
@@ -12,8 +10,5 @@ permissions:
 
 publicHoistPattern:
   - vite
-
-allowBuilds:
-  esbuild: true
 
 minimumReleaseAgeStrict: true
