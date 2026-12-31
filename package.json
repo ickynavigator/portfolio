@@ -40,7 +40,7 @@
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/charts": "^1.6.1",
-    "astro": "7.5.4",
+    "astro": "7.5.5",
     "astro-portabletext": "^1.0.1",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
