@@ -234,8 +234,8 @@ importers:
         specifier: ^4.8.3
         version: 4.8.3
       '@tabler/icons-astro':
-        specifier: ^3.64.0
-        version: 3.64.0(astro@7.5.5(@types/node@26.6.12)(@typescript-eslint/types@8.77.0)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: ^3.65.0
+        version: 3.65.0(astro@7.5.5(@types/node@26.6.12)(@typescript-eslint/types@8.77.0)(jiti@2.7.0)(yaml@2.9.1))
       '@tailwindcss/forms':
         specifier: ^0.5.11
         version: 0.5.11(tailwindcss@4.3.5)
@@ -270,8 +270,8 @@ importers:
         specifier: ^0.13.1
         version: 0.13.1
       posthog-js:
-        specifier: ^1.468.0
-        version: 1.468.0(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^1.469.0
+        version: 1.469.0(@types/react@19.3.4)(react@19.3.1)
       posthog-node:
         specifier: ^6.15.0
         version: 6.15.0(rxjs@7.8.2)
@@ -3014,14 +3014,17 @@ packages:
     resolution: {integrity: sha512-jSCKrutPWitTg6gC9uf4qBbVjPZflFvZl2rSzqtMlypmP7AChg5ZJ2u4sDf2C9d9YyeTotqfT3sHZOoX1LlZIg==}
     engines: {node: '>=20.19 <22 || >=22.12'}
 
-  '@posthog/browser-common@0.17.0':
-    resolution: {integrity: sha512-vQgRGAIY9MrG7dwcWgUYb9ifa7/m2Ko/BKuNns0iDc7eDAgYhKwIcM0vUfGSa+vGTePmF/Qki8DKUAQkx325ww==}
+  '@posthog/browser-common@0.17.1':
+    resolution: {integrity: sha512-mxWFXH+A3xRmzRomeYso2FHaAks/ro0k2+PmFEiiix66ZhoEqYX/gIg0pV/K3o98/6lijwLomE0kr2lrBY/XtA==}
 
   '@posthog/core@1.75.0':
     resolution: {integrity: sha512-bzw4kgaUHmWqNvnJ01YD/mhxh+O75+D0uau+qV/0VoDFDD/RzUNDra2sHOqePqwuf/d/i5n1JEoaYZ6VtIBN3w==}
 
   '@posthog/types@1.430.2':
     resolution: {integrity: sha512-lArG9BNKELOS0nf2POs5muxeouUjc8ZkLx/Dy5dVk0dLoL5v8UygaySyGfMdTlw9GsbLRspNVw+0Ctz86rYwCA==}
+
+  '@posthog/types@1.430.3':
+    resolution: {integrity: sha512-4Qfyr0sgThBKQ3T5qUervtcomrYz0sNwLgsUzbJQxjj1iO/BM6cCH4WLCAO/J7sdQbrE7QzuiTiAUE/Hpne23g==}
 
   '@prettier/parse-srcset@3.1.0':
     resolution: {integrity: sha512-FIRv2rZotO9NP/r66taYqD1zICpPiBbrECqjKV/xqNotqDxF7fLzzUeK+1RSRx9Tenk0DajR/GcRmTJ2qtHaKQ==}
@@ -3807,13 +3810,13 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@tabler/icons-astro@3.64.0':
-    resolution: {integrity: sha512-ox2DaTF/q+2cnbU+K55EkafEAyQAhVAWmxeWFRbK1dGeVFbH3TvLgkjWa8QPVnzhNL6dp1sHyYxwRo+Gl2Ngnw==}
+  '@tabler/icons-astro@3.65.0':
+    resolution: {integrity: sha512-zZjGvx+CM+Poh6CQEP+DA8d6AYMFyZjLIQFqSxgdoylh2/vsCl+cMfm4Kxhj5/WhbrgsWXEm5mbxSVLhGDSKgQ==}
     peerDependencies:
       astro: '>=4.0.0'
 
-  '@tabler/icons@3.64.0':
-    resolution: {integrity: sha512-m+HyW4yDcWhYY1nwFvSvgwx4rjKiGmPKLXsjfW3+WqMNfmOVybBRRwamQ7f6V1Da4DaLWN72To6KOgD/3G/huA==}
+  '@tabler/icons@3.65.0':
+    resolution: {integrity: sha512-1ZtQLOzqKc9zOo+dSIjOzeL3WIlm7I9e6o2oMDI/cPcgHDPiO5srk58Oz9VkKeeNX0eQC0/F63RSF3QdgOLyyw==}
 
   '@tailwindcss/forms@0.5.11':
     resolution: {integrity: sha512-h9wegbZDPurxG22xZSoWtdzc41/OlNEUQERNqI/0fOwa2aVlWGu7C35E/x6LDyD3lgtztFSSjKZyuVM0hxhbgA==}
@@ -5257,6 +5260,9 @@ packages:
   fast-levenshtein@3.0.0:
     resolution: {integrity: sha512-hKKNajm46uNmTlhHSyZkmToAc56uZJwYq7yrciZjqOxnlfQwERDQJmHPUp7m1m9wx8vgOe8IaCKZ5Kv2k1DdCQ==}
 
+  fast-sha256@1.3.0:
+    resolution: {integrity: sha512-n11RGP/lrWEFI/bWdygLxhI+pVeo1ZYIVwvvPkW7azl/rOy+F3HYRZ2K5zeE9mmkhQppyv9sQFx0JM9UabnpPQ==}
+
   fast-string-truncated-width@3.0.3:
     resolution: {integrity: sha512-0jjjIEL6+0jag3l2XWWizO64/aZVtpiGE3t0Zgqxv0DPuxiMjvB3M24fCyhZUO4KomJQPj3LTSUnDP3GpdwC0g==}
 
@@ -6468,8 +6474,8 @@ packages:
     resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
 
-  posthog-js@1.468.0:
-    resolution: {integrity: sha512-nXxCsj7aeE3m+fzv4wujYQ6GUXIgx8EIl32kV4SYNEYEBv169qDvWfTBtqYCv/5Nn8spGlvrdWgMMyOvrVkf/g==}
+  posthog-js@1.469.0:
+    resolution: {integrity: sha512-sA78pI89LzaTKnhB2KoQNVUVh1M1ZzIar58x4bqo/XNtzpHsB9KTy2M/HqnY7XwnS68tjsf5yQGMsVOLaT0OMw==}
     peerDependencies:
       '@types/react': '>=16.8.0'
       react: '>=16.8.0'
@@ -10636,10 +10642,10 @@ snapshots:
 
   '@portabletext/types@4.0.3': {}
 
-  '@posthog/browser-common@0.17.0':
+  '@posthog/browser-common@0.17.1':
     dependencies:
       '@posthog/core': 1.75.0
-      '@posthog/types': 1.430.2
+      '@posthog/types': 1.430.3
       dompurify: 3.5.1
       fflate: 0.4.9
       preact: 10.29.8
@@ -10651,6 +10657,8 @@ snapshots:
       '@posthog/types': 1.430.2
 
   '@posthog/types@1.430.2': {}
+
+  '@posthog/types@1.430.3': {}
 
   '@prettier/parse-srcset@3.1.0': {}
 
@@ -11924,12 +11932,12 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@tabler/icons-astro@3.64.0(astro@7.5.5(@types/node@26.6.12)(@typescript-eslint/types@8.77.0)(jiti@2.7.0)(yaml@2.9.1))':
+  '@tabler/icons-astro@3.65.0(astro@7.5.5(@types/node@26.6.12)(@typescript-eslint/types@8.77.0)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
-      '@tabler/icons': 3.64.0
+      '@tabler/icons': 3.65.0
       astro: 7.5.5(@types/node@26.6.12)(@typescript-eslint/types@8.77.0)(jiti@2.7.0)(yaml@2.9.1)
 
-  '@tabler/icons@3.64.0': {}
+  '@tabler/icons@3.65.0': {}
 
   '@tailwindcss/forms@0.5.11(tailwindcss@4.3.5)':
     dependencies:
@@ -13434,6 +13442,8 @@ snapshots:
     dependencies:
       fastest-levenshtein: 1.0.16
 
+  fast-sha256@1.3.0: {}
+
   fast-string-truncated-width@3.0.3: {}
 
   fast-string-width@3.0.2:
@@ -14630,13 +14640,14 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
-  posthog-js@1.468.0(@types/react@19.3.4)(react@19.3.1):
+  posthog-js@1.469.0(@types/react@19.3.4)(react@19.3.1):
     dependencies:
-      '@posthog/browser-common': 0.17.0
+      '@posthog/browser-common': 0.17.1
       '@posthog/core': 1.75.0
-      '@posthog/types': 1.430.2
+      '@posthog/types': 1.430.3
       core-js: 3.51.0
       dompurify: 3.5.1
+      fast-sha256: 1.3.0
       fflate: 0.4.9
       preact: 10.29.8
       web-vitals: 6.2.3
